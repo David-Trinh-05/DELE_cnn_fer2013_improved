@@ -1,0 +1,8 @@
+# Keras 3 (TFSMLayer, model.export) ships with TensorFlow >= 2.16
+tensorflow>=2.16
+opencv-python
+numpy
+scikit-learn
+matplotlib
+seaborn
+jupyter
